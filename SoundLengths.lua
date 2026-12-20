@@ -3511,6 +3511,7 @@ SpeakStoneSoundLengths_Pack_SpeakStone_Forever_Chatter = {
     ["npc276796_gossip1.ogg"] = 5.17,
     ["npc276801_gossip1.ogg"] = 2.13,
     ["npc276805_gossip1.ogg"] = 29.08,
+    ["npc276832_gossip1.ogg"] = 40.16,
     ["npc276833_gossip1.ogg"] = 35.42,
     ["npc277024_gossip1.ogg"] = 18.41,
     ["npc277024_gossip2.ogg"] = 13.99,
