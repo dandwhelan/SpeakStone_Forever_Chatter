@@ -1,3 +1,12 @@
+## 6.5.3 (December 2026)
+
+- 9 greetings now have a second recording for female characters, where the words on screen change.
+- 68 greetings re-recorded so each character keeps the same voice everywhere, including the Ironforge Guards.
+
+Please update SpeakStone Forever and all its voice packs together.
+
+Unofficial; not affiliated with Blizzard Entertainment. The voices are similar to the in-game characters.
+
 ## 6.5.2 (December 2026)
 
 - 13 new greeting lines.
