@@ -2013,6 +2013,7 @@ SpeakStoneSoundLengths_Pack_SpeakStone_Forever_Chatter = {
     ["npc16014_gossip1.ogg"] = 9.40,
     ["npc16015_gossip1.ogg"] = 17.58,
     ["npc16015_gossip2.ogg"] = 15.21,
+    ["npc16015_gossip3.ogg"] = 15.03,
     ["npc16016_gossip1.ogg"] = 8.46,
     ["npc16032_gossip1.ogg"] = 3.46,
     ["npc16033_gossip1.ogg"] = 24.90,
