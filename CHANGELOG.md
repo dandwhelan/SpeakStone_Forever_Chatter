@@ -1,3 +1,12 @@
+## 7.0.1 (December 2026)
+
+- 80 new greetings.
+- 5 lines re-recorded.
+
+Please update SpeakStone Forever and all its voice packs together.
+
+Unofficial; not affiliated with Blizzard Entertainment. The voices are similar to the in-game characters.
+
 ## 7.0.0 (December 2026)
 
 - 83 new lines.
