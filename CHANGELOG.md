@@ -1,3 +1,12 @@
+## 7.0.5 (January 2027)
+
+- 11 new greetings.
+- 9 lines re-recorded.
+
+Please update SpeakStone Forever and all its voice packs together.
+
+Unofficial; not affiliated with Blizzard Entertainment. The voices are similar to the in-game characters.
+
 ## 7.0.3 (December 2026)
 
 - This pack has its own emerald icon in the add-on list.
